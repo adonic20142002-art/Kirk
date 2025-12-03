@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>夏娃兒精品店 - Hawaiitoys 網頁複製</title>
+    <!-- 載入 Tailwind CSS CDN，用於快速響應式造型 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* 自訂風格：確保字體為 Inter 或通用無襯線字體，並設定主色調 */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7; /* 輕微的灰色背景 */
+        }
+        .product-card {
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 頂部導航欄 (Header) -->
+    <header class="bg-white shadow-md sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- 網站標誌/名稱 -->
+                <div class="flex-shrink-0">
+                    <a href="#" class="text-2xl font-bold text-red-500 tracking-wider">
+                        hawaiitoys <span class="text-gray-800 text-sm font-normal ml-2">夏娃兒精品店</span>
+                    </a>
+                </div>
+
+                <!-- 桌面版菜單 -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#" class="text-gray-600 hover:text-red-500 transition duration-150">商品</a>
+                    <a href="#" class="text-gray-600 hover:text-red-500 transition duration-150">送貨方式</a>
+                    <a href="#" class="text-gray-600 hover:text-red-500 transition duration-150">付款方式</a>
+                    <a href="#" class="text-gray-600 hover:text-red-500 transition duration-150">關於我們</a>
+                    <a href="#" class="text-gray-600 hover:text-red-500 transition duration-150">退貨及退款政策</a>
+                </nav>
+
+                <!-- 右側功能 (貨幣/語言/登入) -->
+                <div class="flex items-center space-x-4">
+                    <span class="text-sm text-gray-700 font-medium">HKD</span>
+                    <span class="text-sm text-gray-700 font-medium hidden sm:inline">繁</span>
+                    <button class="flex items-center space-x-1 text-red-500 hover:text-red-600 transition duration-150">
+                        <!-- 登入圖標 (Lucide icon placeholder) -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                        <span class="text-sm hidden sm:inline">登入/註冊</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主內容區 -->
+    <main class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+
+        <!-- 橫幅/商店資訊區 -->
+        <section class="mb-10 bg-white p-6 rounded-xl shadow-lg border-t-4 border-red-500">
+            <h1 class="text-3xl font-extrabold text-gray-900 mb-4">歡迎來到 夏娃兒精品店 (hawaiitoys)</h1>
+            <p class="text-lg text-gray-700 mb-4 leading-relaxed">
+                <span class="font-bold text-red-500">❣️2間門市位於：</span>
+                荃灣西海之戀商場2樓2121號鋪（12:30-9:30pm)/ 荃灣南豐中心2樓43號(1-9pm) Tel: 2110 1519
+            </p>
+            <p class="text-gray-600 mb-4">
+                🤗本店經營超過14年，專售日本直送卡通精品，每天都有新貨上架更新，過千款商品現貨發售，亦專設訂做畢業公仔！歡迎自助下單！
+            </p>
+            <div class="flex flex-wrap gap-4">
+                <a href="#" class="text-sm font-medium text-blue-600 hover:underline">👉🏻 Follow 本店 Facebook</a>
+                <a href="#" class="text-sm font-medium text-pink-600 hover:underline">👉🏻 Follow 本店 Instagram</a>
+            </div>
+        </section>
+
+        <!-- 產品列表/側邊欄佈局 -->
+        <div class="flex flex-col md:flex-row gap-8">
+            
+            <!-- 產品分類側邊欄 (Sidebar) -->
+            <aside class="w-full md:w-64 bg-white p-6 rounded-xl shadow-lg md:sticky md:top-20 h-fit">
+                <h2 class="text-xl font-bold text-gray-800 mb-4 border-b pb-2">商品分類</h2>
+                <ul class="space-y-2 text-sm">
+                    <!-- 根據瀏覽結果提供的分類 -->
+                    <li><a href="#" class="text-gray-600 hover:text-red-500">Live直播清貨</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-red-500">特價清貨半價起</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-red-500 font-semibold text-red-500">Chikawa 自嘲熊</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-red-500">Kitty Melody Kuromi</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-red-500">角落生物</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-red-500">小熊維尼/跳跳虎</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-red-500">叮噹Doraemon</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-red-500">Bath Ball 浴球</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-red-500">門簾 Puzzle砌圖</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-red-500">預訂商品</a></li>
+                </ul>
+            </aside>
+
+            <!-- 產品網格 (Product Grid) -->
+            <section class="flex-1">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6">新品上架推薦</h2>
+                
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6">
+                    
+                    <!-- 產品卡片 1: Chiikawa -->
+                    <div class="product-card bg-white p-4 rounded-xl shadow-md flex flex-col justify-between">
+                        <div class="mb-4">
+                            <div class="bg-gray-200 h-40 w-full rounded-lg flex items-center justify-center text-gray-500 text-sm mb-3">
+                                                            </div>
+                            <h3 class="text-sm font-semibold text-gray-900 line-clamp-2 min-h-10">
+                                日本直送Chiikawa 聖誕節系列公仔掛飾
+                            </h3>
+                        </div>
+                        <div class="flex justify-between items-center mt-2">
+                            <span class="text-lg font-bold text-red-600">HKD 178.00</span>
+                            <button class="bg-red-500 text-white text-xs px-3 py-1.5 rounded-full hover:bg-red-600 transition duration-150">
+                                選購
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- 產品卡片 2: Monchhichi -->
+                    <div class="product-card bg-white p-4 rounded-xl shadow-md flex flex-col justify-between">
+                        <div class="mb-4">
+                            <div class="bg-gray-200 h-40 w-full rounded-lg flex items-center justify-center text-gray-500 text-sm mb-3">
+                                                            </div>
+                            <h3 class="text-sm font-semibold text-gray-900 line-clamp-2 min-h-10">
+                                日本直送monchiichi 公仔掛飾
+                            </h3>
+                        </div>
+                        <div class="flex justify-between items-center mt-2">
+                            <span class="text-lg font-bold text-red-600">HKD 148.00</span>
+                            <button class="bg-red-500 text-white text-xs px-3 py-1.5 rounded-full hover:bg-red-600 transition duration-150">
+                                選購
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- 產品卡片 3: Sanrio 盲盒 -->
+                    <div class="product-card bg-white p-4 rounded-xl shadow-md flex flex-col justify-between">
+                        <div class="mb-4">
+                            <div class="bg-gray-200 h-40 w-full rounded-lg flex items-center justify-center text-gray-500 text-sm mb-3">
+                                                            </div>
+                            <h3 class="text-sm font-semibold text-gray-900 line-clamp-2 min-h-10">
+                                日本直送sanrio 御守手袋掛飾盲盒隨機抽出
+                            </h3>
+                        </div>
+                        <div class="flex justify-between items-center mt-2">
+                            <span class="text-lg font-bold text-red-600">HKD 39.00</span>
+                            <button class="bg-red-500 text-white text-xs px-3 py-1.5 rounded-full hover:bg-red-600 transition duration-150">
+                                選購
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- 產品卡片 4: Sanrio 國王系列 (已售罄) -->
+                    <div class="product-card bg-white p-4 rounded-xl shadow-md flex flex-col justify-between opacity-70">
+                        <div class="mb-4">
+                            <div class="bg-gray-200 h-40 w-full rounded-lg flex items-center justify-center text-gray-500 text-sm mb-3 relative">
+                                                                <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-gray-900 text-white text-lg font-bold py-1 px-4 rounded-full">
+                                    售罄
+                                </span>
+                            </div>
+                            <h3 class="text-sm font-semibold text-gray-900 line-clamp-2 min-h-10">
+                                日本直送Sanrio 國王系列公仔掛飾
+                            </h3>
+                        </div>
+                        <div class="flex justify-between items-center mt-2">
+                            <span class="text-lg font-bold text-gray-400">HKD 188.00</span>
+                            <button class="bg-gray-400 text-white text-xs px-3 py-1.5 rounded-full cursor-not-allowed">
+                                已售完
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- 產品卡片 5: Usahana斜孭袋 -->
+                    <div class="product-card bg-white p-4 rounded-xl shadow-md flex flex-col justify-between">
+                        <div class="mb-4">
+                            <div class="bg-gray-200 h-40 w-full rounded-lg flex items-center justify-center text-gray-500 text-sm mb-3">
+                                                            </div>
+                            <h3 class="text-sm font-semibold text-gray-900 line-clamp-2 min-h-10">
+                                日本直送Usahana斜孭袋
+                            </h3>
+                        </div>
+                        <div class="flex justify-between items-center mt-2">
+                            <span class="text-lg font-bold text-red-600">HKD 199.00</span>
+                            <button class="bg-red-500 text-white text-xs px-3 py-1.5 rounded-full hover:bg-red-600 transition duration-150">
+                                選購
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- 產品卡片 6: Sanrio透明御守掛飾 -->
+                    <div class="product-card bg-white p-4 rounded-xl shadow-md flex flex-col justify-between">
+                        <div class="mb-4">
+                            <div class="bg-gray-200 h-40 w-full rounded-lg flex items-center justify-center text-gray-500 text-sm mb-3">
+                                                            </div>
+                            <h3 class="text-sm font-semibold text-gray-900 line-clamp-2 min-h-10">
+                                日本直送Sanrio透明御守掛飾
+                            </h3>
+                        </div>
+                        <div class="flex justify-between items-center mt-2">
+                            <span class="text-lg font-bold text-red-600">HKD 68.00</span>
+                            <button class="bg-red-500 text-white text-xs px-3 py-1.5 rounded-full hover:bg-red-600 transition duration-150">
+                                選購
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 底部載入更多按鈕 -->
+                <div class="text-center mt-10">
+                    <button class="bg-white border border-gray-300 text-gray-700 font-medium py-3 px-8 rounded-full hover:bg-gray-100 transition duration-150 shadow-md">
+                        載入更多商品
+                    </button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- 頁腳 (Footer) -->
+    <footer class="bg-gray-800 text-white mt-12">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-8">
+                <!-- 連結欄位 1 -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-red-400">商店資訊</h4>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li><a href="#" class="hover:text-white transition duration-150">關於我們</a></li>
+                        <li><a href="#" class="hover:text-white transition duration-150">聯絡我們</a></li>
+                        <li><a href="#" class="hover:text-white transition duration-150">門市地址</a></li>
+                    </ul>
+                </div>
+                <!-- 連結欄位 2 -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-red-400">客戶服務</h4>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li><a href="#" class="hover:text-white transition duration-150">送貨方式</a></li>
+                        <li><a href="#" class="hover:text-white transition duration-150">付款方式</a></li>
+                        <li><a href="#" class="hover:text-white transition duration-150">退貨及退款政策</a></li>
+                    </ul>
+                </div>
+                <!-- 社交媒體/聯繫方式 -->
+                <div class="col-span-2 md:col-span-1">
+                    <h4 class="text-lg font-semibold mb-4 text-red-400">聯繫我們</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-150">
+                            <!-- Facebook 圖標 SVG -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.259 0-5.192 1.583-5.192 4.615v3.385z"></path></svg>
+                        </a>
+                        <!-- 可以在此處添加 Instagram 等其他社交媒體圖標 -->
+                    </div>
+                    <p class="mt-4 text-sm text-gray-400">Tel: 2110 1519</p>
+                </div>
+            </div>
+
+            <!-- 版權信息 -->
+            <div class="mt-10 border-t border-gray-700 pt-6 text-center text-sm text-gray-500">
+                &copy; 2024 Hawaiitoys 夏娃兒精品店. 版權所有.
+                <p class="mt-2">提供電子商貿服務 掌舖 (Boutir)</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
